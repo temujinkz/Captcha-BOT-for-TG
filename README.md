@@ -156,3 +156,7 @@ To go back and use Polling instead Webhook, just set the config back to False:
 ```python
 "CAPTCHABOT_USE_WEBHOOK": False,
 ```
+
+## Credits
+
+Based on [J-Rios/TLG_JoinCaptchaBot](https://github.com/J-Rios/TLG_JoinCaptchaBot) (GPL-3.0). The original author's license and copyright notices are kept in `LICENSE`.
