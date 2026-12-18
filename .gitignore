@@ -8,3 +8,5 @@
 **/*.pkl
 **/*.log
 **/*.ignore
+
+.env

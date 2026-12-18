@@ -16,10 +16,22 @@ Upon a new user join a group, the Bot send an image-based [captcha challenge](ht
 
 ## Configuration
 
-All Bot configurations can be done easily by modifying them in the **"src/settings.json"** file.
+Defaults live in `src/settings.py`. Every setting can be overridden with an environment variable named `CAPTCHABOT_<NAME>`, which is the easiest way to keep your token out of the code:
 
-For more experienced users, you can use environment variables to setup all that properties (this is really useful for advance deployment when using [Virtual Environments](https://docs.python.org/3/tutorial/venv.html) and/or [Docker](https://docs.docker.com/get-started/) to isolate the Bot process execution).
+```bash
+cp .env.example .env   # then fill in CAPTCHABOT_TOKEN and CAPTCHABOT_OWNER
+set -a; source .env; set +a   # export them into your shell (or pass them to Docker with --env-file .env)
+```
 
+| Variable | Required | What it is |
+|---|---|---|
+| `CAPTCHABOT_TOKEN` | yes | Bot token from [@BotFather](https://t.me/BotFather) |
+| `CAPTCHABOT_OWNER` | yes | Your Telegram user id or @username |
+| `CAPTCHABOT_INIT_LANG` | no | Default language for new groups |
+| `CAPTCHABOT_INIT_CAPTCHA_TIME_MIN` | no | Minutes a new member has to solve the captcha |
+| `CAPTCHABOT_USE_WEBHOOK` | no | `1` to use a webhook instead of polling |
+
+The full list is in `src/constants.py`.
 
 ## Usage
 

@@ -21,7 +21,6 @@ Version:
 
 from os import path as os_path
 from os import getenv as os_getenv
-from typing import Any
 from settings import SETTINGS
 
 
